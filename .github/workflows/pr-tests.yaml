@@ -33,4 +33,4 @@ jobs:
           create_issue_comment: true
           pull_request_status_name: "Betka-fedmsg - Fedora-45"
           variables: "REPO_URL=${{ github.server_url }}/${{ github.repository }};REPO_NAME=${{ github.repository }};PR_NUMBER=${{ github.event.issue.number }}"
-          compose: "Fedora-latest"
+          compose: "Fedora-45"
