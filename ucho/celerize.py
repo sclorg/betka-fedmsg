@@ -28,6 +28,7 @@ class Celerize:
 
     def __init__(self, config_map_file):
         self.celerize_config = anymarkup.parse_file(config_map_file)
+        print(self.celerize_config)
         self._celery_app = None
 
     @property
