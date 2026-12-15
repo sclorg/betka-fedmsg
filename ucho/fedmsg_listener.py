@@ -37,4 +37,5 @@ def listen_from_fedora_messaging():
     celerize = Celerize(
         os.path.join(get_configuration_path(), "fedmsg-celerize-map.yaml")
     )
+    print("Start consuming messages...")
     api.consume(celerize.fedora_messaging_callback)
